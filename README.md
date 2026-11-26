@@ -2,11 +2,53 @@
 
 Portfólio de projetos em Power BI com dashboards interativos, ETL no Power Query, modelagem dimensional, DAX avançado e visualização orientada a insights. Inclui análises de vendas, marketing, finanças e operações, integrando múltiplas fontes de dados e aplicando boas práticas de BI.
 
-Este repositório contém uma coleção de projetos desenvolvidos durante cursos de Power BI da Alura, demonstrando diferentes técnicas e aplicações de Business Intelligence.
+Inclui o dashboard **PNCP Compras Saúde** (estágio Medlaser) e projetos desenvolvidos em cursos de Power BI da Alura.
 
 ## 📚 Projetos
 
-### 1. **Analisando dados de uma forma diferente**
+### 1. **PNCP Compras Saúde**
+**Arquivo:** `pncp.pbix`  
+**Repo completo (pipeline + SQL + docs):** [pncp-compras-saude](https://github.com/Lu1zHenr1qu3/pncp-compras-saude)
+
+<p align="center"><strong>Visão geral</strong></p>
+<p align="center"><img src="./PNCP%20Compras%20Saude/01-visao-geral.png" alt="Visão geral" width="900"></p>
+
+<p align="center"><strong>Mercado e concorrência</strong></p>
+<p align="center"><img src="./PNCP%20Compras%20Saude/02-mercado.png" alt="Mercado e concorrência" width="900"></p>
+
+<p align="center"><strong>Geografia (SP)</strong></p>
+<p align="center"><img src="./PNCP%20Compras%20Saude/03-geografia.png" alt="Geografia (SP)" width="900"></p>
+
+<p align="center"><strong>Recorte Medlaser</strong></p>
+<p align="center"><img src="./PNCP%20Compras%20Saude/04-medlaser.png" alt="Recorte Medlaser" width="900"></p>
+
+<p align="center"><strong>Insight — Visão geral</strong></p>
+<p align="center"><img src="./PNCP%20Compras%20Saude/05-insight-visao-geral.png" alt="Insight Visão geral" width="900"></p>
+
+<p align="center"><strong>Insight — Mercado</strong></p>
+<p align="center"><img src="./PNCP%20Compras%20Saude/06-insight-mercado.png" alt="Insight Mercado" width="900"></p>
+
+<p align="center"><strong>Insight — Geografia</strong></p>
+<p align="center"><img src="./PNCP%20Compras%20Saude/07-insight-geografia.png" alt="Insight Geografia" width="900"></p>
+
+<p align="center"><strong>Insight — Medlaser</strong></p>
+<p align="center"><img src="./PNCP%20Compras%20Saude/08-insight-medlaser.png" alt="Insight Medlaser" width="900"></p>
+
+**Resumo:**
+Dashboard de compras públicas de saúde e odontologia em São Paulo a partir do Portal Nacional de Contratações Públicas (PNCP). Pipeline em Python → Supabase (`pncp.vw_analitica`) → Power BI (Import), com 4 páginas operacionais, 4 de insights e tooltips de página. Foco comercial Medlaser (odontologia, material, itens laser).
+
+**Principais Técnicas:**
+- Extração via API pública (PNCP) e carga no PostgreSQL/Supabase
+- Modelagem analítica com views SQL e métrica de economia útil
+- Power BI Desktop + Service (tema customizado `#1351B4`)
+- Páginas de insight e tooltips de relatório
+- Recorte comercial (odontologia / Medlaser)
+
+**Contexto:** Estágio Medlaser (BI)
+
+---
+
+### 2. **Analisando dados de uma forma diferente**
 **Arquivo:** `Power BI analisando dados de forma inteligente.pbix`
 
 ![Dashboard - Análise Inteligente](./Analisando%20dados%20de%20uma%20forma%20diferente/Captura%20de%20tela%202026-01-19%20174750.png)
@@ -27,7 +69,7 @@ Projeto focado em análise inteligente de dados utilizando Power BI. Este curso 
 
 ---
 
-### 2. **Desafio Semana 1**
+### 3. **Desafio Semana 1**
 **Arquivo:** `Desafio semana 1 Alura.pbix`
 
 ![Dashboard - Desafio Semana 1 - Visualização 1](./Desafio%20Semana%201/Captura%20de%20tela%202026-01-19%20174941.png)
@@ -49,7 +91,7 @@ Primeiro desafio prático do curso Power BI Desktop: construindo meu primeiro da
 
 ---
 
-### 3. **Desafio Semana 2**
+### 4. **Desafio Semana 2**
 **Arquivo:** `Relatorio Desafio Semana 2 Alura.pbix`
 
 ![Dashboard - Desafio Semana 2 - Visualização 1](./Desafio%20Semana%202/Captura%20de%20tela%202026-01-19%20175139.png)
@@ -66,7 +108,7 @@ Segundo desafio prático focado em técnicas intermediárias de Power BI. Este p
 
 ---
 
-### 4. **Gatito Pet**
+### 5. **Gatito Pet**
 **Arquivo:** `Gatito_PetShop.pbix`
 
 ![Dashboard - Gatito Pet Shop](./Gatito%20Pet/Captura%20de%20tela%202026-01-19%20175311.png)
@@ -82,7 +124,7 @@ Dashboard desenvolvido para análise de dados de uma pet shop. Este projeto apli
 
 ---
 
-### 5. **Hospital Vida Plena**
+### 6. **Hospital Vida Plena**
 **Arquivo:** `Analise Hospital Vida Plena.pbix`
 
 ![Dashboard - Hospital Vida Plena - Visualização 1](./Hospital%20Vida%20Plena/Captura%20de%20tela%202026-01-19%20175405.png)
@@ -99,7 +141,7 @@ Projeto de análise de dados para um hospital, focado em métricas de saúde, op
 
 ---
 
-### 6. **Power BI com IA**
+### 7. **Power BI com IA**
 **Arquivo:** `Powerbi com IA.pbix`
 
 ![Dashboard - Power BI com IA - Visualização 1](./Power%20BI%20com%20IA/Captura%20de%20tela%202026-01-19%20175520.png)
@@ -121,7 +163,7 @@ Projeto inovador que combina Power BI com Inteligência Artificial, utilizando o
 
 ---
 
-### 7. **Relatório de Vendas**
+### 8. **Relatório de Vendas**
 **Arquivo:** `relatorio-aula1.pbix`
 
 ![Dashboard - Relatório de Vendas](./Relatorio%20de%20Vendas/Captura%20de%20tela%202026-01-19%20175717.png)
@@ -137,7 +179,7 @@ Projeto inicial focado na criação de um relatório de vendas básico. Este é 
 
 ---
 
-### 8. **Relatório ZOOP**
+### 9. **Relatório ZOOP**
 **Arquivo:** `Relatorio Zoop.pbix`
 
 ![Dashboard - Relatório ZOOP - Visualização 1](./Relatorio%20ZOOP/Captura%20de%20tela%202026-01-19%20175810.png)
@@ -156,7 +198,7 @@ Dashboard desenvolvido para análise da plataforma Zoop, demonstrando técnicas 
 
 ---
 
-### 9. **TechSafe**
+### 10. **TechSafe**
 **Arquivo:** `TechSafe.pbix`
 
 ![Dashboard - TechSafe - Visualização 1](./TechSafe/Captura%20de%20tela%202026-01-19%20180102.png)
@@ -178,7 +220,7 @@ Projeto de análise de dados para a TechSafe, demonstrando técnicas avançadas 
 
 ---
 
-### 10. **Vendas Geral (LOTUS)**
+### 11. **Vendas Geral (LOTUS)**
 **Arquivo:** `Dashboard Vendas LOTUS.pbix`
 
 ![Dashboard - Vendas LOTUS - Visualização 1](./Vendas%20Geral/Captura%20de%20tela%202026-01-19%20180307.png)
