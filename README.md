@@ -44,7 +44,7 @@ Dashboard de compras públicas de saúde e odontologia em São Paulo a partir do
 - Páginas de insight e tooltips de relatório
 - Recorte comercial (odontologia / Medlaser)
 
-**Contexto:** Estágio Medlaser (BI)
+**Contexto:** Analista de Dados, Automação e CRM
 
 ---
 
